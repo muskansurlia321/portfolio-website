@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Portfolio Website</title>
+    <link rel="stylesheet" href="style.css" />
+    <script
+      src="https://kit.fontawesome.com/e5b9d821c9.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <div id="header">
+      <img src=" " height="100%" width="100%" />
+
+      <div class="container">
+        <nav>
+          <img src="images/name.jpg" class="logo" />
+          <ul id="sidemenu">
+            <li><a href="#header">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Achievements</a></li>
+            <li><a href="#portfolio">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <i class="fas fa-times" onclick="closemenu()"></i>
+          </ul>
+          <i class="fas fa-bars" onclick="openmenu()"></i>
+        </nav>
+
+        <div class="header-text">
+          <p>Student</p>
+          <h1>Hi, I'm <span>Muskan</span> <br />Surlia From New Delhi</h1>
+        </div>
+      </div>
+    </div>
+
+    <!------------ about ---------------------------->
+    <div id="about">
+      <div class="container">
+        <div class="row">
+          <div class="about-col-1">
+            <img src="images/user.png" />
+          </div>
+          <div class="about-col-2">
+            <h1 class="sub-title">About Me</h1>
+            <p>
+              Motivated third-year B.Tech student in Computer Science and
+              Engineering at IGDTUW, with a strong passion for full-stack
+              development and hands-on experience in building frontend projects.
+              Enthusiastic about participating in hackathons and collaborative
+              events to strengthen teamwork, problem-solving, and innovation
+              skills. Actively engaged in solving Data Structures and Algorithms
+              (DSA) problems on LeetCode, with a keen interest in exploring
+              multiple approaches to problem-solving.
+            </p>
+
+            <div class="tab-titles">
+              <p class="tab-links active-link" onclick="opentab('skills')">
+                Skills
+              </p>
+              <p class="tab-links" onclick="opentab('experience')">
+                Experience
+              </p>
+              <p class="tab-links" onclick="opentab('education')">Education</p>
+            </div>
+            <div class="tab-contents active-tab" id="skills">
+              <ul>
+                <li>
+                  <span>Frontened Development</span><br />Designing Web/App
+                  interfaces
+                </li>
+                <li><span>JAVA </span><br />Data Structure And Algorithms</li>
+                <li>
+                  <span>Tools and FrameWorks</span><br />Canva , Figma ,
+                  BootStrap
+                </li>
+                <!-- <li><span>App Development</span><br>Building Android/ios Apps</li> -->
+              </ul>
+            </div>
+            <div class="tab-contents" id="experience">
+              <ul>
+                <li>
+                  <span>29.05.2024 - 21.07.2024</span><br />Internshala Training
+                  Internship
+                </li>
+                <li>
+                  <span>3.06.2025 - 12.07.2025</span><br />Generative AI and
+                  Prompt Engineering Internship
+                </li>
+                <!-- <li><span>2019 - 2021</span><br>Team Lead at StarApp LLC.</li>
+                        <li><span>2017 - 2019</span><br>UI/UX Design Executive at Coin Digital Ltd.</li>
+                        <li><span>2016 - 2017</span><br>Internship at eKart eCommerce</li>  -->
+              </ul>
+            </div>
+            <div class="tab-contents" id="education">
+              <ul>
+                <li>
+                  <span>2021</span><br />
+                  10th passed - Ekta Model Secondary School
+                </li>
+                <li>
+                  <span>2023</span><br />12th passed - SKV Dharampura Najafgarh
+                </li>
+                <li><span>2023</span><br />pursuing B.Tech - IGDTUW</li>
+                <li><span>2023 - 2027</span><br />Katalyst Scholar</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ----------- services ---------------! -->
+
+    <div id="services">
+      <div class="container">
+        <h1 class="sub-title">My Achievements</h1>
+        <div class="services-list">
+          <div>
+            <i class="fa-solid fa-code"></i>
+            <h2>GEN AI Study JAM</h2>
+            <p>
+              As a participant in the Generative AI Study JAM on Google Cloud, I
+              gained hands-on experience with tools like Vertex AI and the PaLM
+              API to build and deploy generative AI models. I learned to create
+              AI-driven applications, such as chatbots and content generators,
+              while exploring real-world use cases and refining my understanding
+              of large language models (LLMs).
+            </p>
+            <a
+              href="https://drive.google.com/file/d/1_SwtX1s4yjzquTL81B4Q0FryoTLPLew5/view?usp=drive_link"
+              >Learn more</a
+            >
+          </div>
+          <div>
+            <i class="fa-solid fa-crop"></i>
+            <h2>JAVA Beginner to Advance Level - Udemy Course</h2>
+            <p>
+              In the Java Beginner to Advanced course on Udemy, I learned core
+              Java concepts and object-oriented programming, progressing to
+              advanced topics like multithreading, collections, and building
+              real-world applications.
+            </p>
+            <a href="#">Learn more</a>
+          </div>
+          <div>
+            <i class="fa-brands fa-app-store"></i>
+            <h2>Python bootcamp from zero to hero - udemy course</h2>
+            <p>
+              In the Python Bootcamp from Zero to Hero on Udemy, I learned
+              Python fundamentals, including data types, loops, and functions,
+              and advanced topics like object-oriented programming, web
+              development, and data analysis. The course equipped me with
+              practical skills to build real-world projects and solve complex
+              problems using Python.
+            </p>
+            <a
+              href="https://drive.google.com/file/d/1B6stSpGb3yaYF1D2FARucliv9GBDk2tz/view?usp=sharing"
+              >Learn more</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- --------------- portfolio -------------------- -->
+
+    <div id="portfolio">
+      <div class="container">
+        <h1 class="sub-title">My Projects</h1>
+        <div class="work-list">
+          <div class="work">
+            <img src="images/airesume.jpg" />
+            <div class="layer">
+              <h3>AI Resume Builder - Automatically generates Resume</h3>
+              <p>
+                The AI Resume Builder is a chatbot-powered tool that helps users
+                create ATS-friendly resumes using text or voice input. It
+                collects details like education, skills, projects, and
+                experience, with options to upload an existing resume or analyze
+                GitHub repositories for project insights. The system generates
+                polished resumes using LaTeX templates, which can be downloaded
+                as PDFs. Built with Streamlit (frontend) and Python (backend),
+                it leverages speech_recognition for voice input and PyGithub for
+                GitHub analysis.
+              </p>
+              <a href="https://github.com/muskansurlia321/genai_airesume.git"
+                ><i class="fa-solid fa-arrow-up-right-from-square"></i
+              ></a>
+            </div>
+          </div>
+          <!-- <div class="work">
+                    <img src="images/work-2.png" >
+                    <div class="layer">
+                        <h3>Music App</h3>
+                        <p>The app connects you to the talented people around the world.
+                            Download it from play store.</p>
+                            <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div> -->
+          <!-- <div class="work">
+            <img src="images/library.jpg" />
+            <div class="layer">
+              <h3>CommitSphere - Github Heatmap DashBoard</h3>
+              <p>
+                The GitHub Heatmap Dashboard is a responsive web application
+                built with React + Vite that visualizes a developer’s GitHub
+                activity. Users can enter any GitHub username to view a
+                contribution heatmap, profile details, repositories, and coding
+                streaks. Designed with a clean UI and interactive charts, it
+                helps track progress, highlight coding consistency, and present
+                GitHub activity in a clear, engaging format.
+              </p>
+              <a href="https://github-heatmap-woad.vercel.app/"
+                ><i class="fa-solid fa-arrow-up-right-from-square"></i
+              ></a>
+            </div>
+          </div> -->
+
+          <div class="work">
+            <img src="images/githubpro.jpg" />
+            <div class="layer">
+              <h3>CommitSphere - Github Heatmap DashBoard</h3>
+              <p>
+                The GitHub Heatmap Dashboard is a responsive web application
+                built with React + Vite that visualizes a developer’s GitHub
+                activity. Users can enter any GitHub username to view a
+                contribution heatmap, profile details, repositories, and coding
+                streaks. Designed with a clean UI and interactive charts, it
+                helps track progress, highlight coding consistency, and present
+                GitHub activity in a clear, engaging format.
+              </p>
+              <a href="https://github-heatmap-woad.vercel.app/"
+                ><i class="fa-solid fa-arrow-up-right-from-square"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+        <a href="#" class="btn">See more</a>
+      </div>
+    </div>
+
+    <!-- ---------------- contact -------------- -->
+
+    <div id="contact">
+      <div class="container">
+        <div class="row">
+          <div class="contact-left">
+            <h1 class="sub-title">Contact Me</h1>
+            <p>
+              <i class="fa-sharp fa-solid fa-paper-plane"></i
+              >muskansurlia3@gmail.com
+            </p>
+            <p><i class="fa-solid fa-phone"></i>9911809921</p>
+            <div class="social-icons">
+              <!-- <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter-square"></i></a> -->
+              <a
+                href="https://www.instagram.com/_muskiii_2005?igsh=MW9rM28wa2g1a3U4Zg=="
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a
+                href="https://www.linkedin.com/in/muskan-surlia-a84772294?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app "
+                ><i class="fa-brands fa-linkedin"></i
+              ></a>
+            </div>
+            <a href="images/resumeforProtfolio.pdf" download class="btn btn2"
+              >Download CV</a
+            >
+          </div>
+          <div class="contact-right">
+            <form name="submit-to-google-sheet">
+              <input type="text" name="Name" placeholder="Your Name" required />
+              <input
+                type="email"
+                name="Email"
+                placeholder="Your email"
+                required
+              />
+              <textarea
+                name="Message"
+                rows="6"
+                placeholder="Your Message"
+              ></textarea>
+              <button type="submit" class="btn btn2">Submit</button>
+            </form>
+            <span id="msg"></span>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>my_portfolio<i class="fa-solid fa-heart"></i></p>
+      </div>
+    </div>
+
+    <script>
+      var tablinks = document.getElementsByClassName("tab-links");
+      var tabcontents = document.getElementsByClassName("tab-contents");
+
+      function opentab(tabname) {
+        for (tablink of tablinks) {
+          tablink.classList.remove("active-link");
+        }
+        for (tabcontent of tabcontents) {
+          tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+      }
+    </script>
+
+    <script>
+      var sidemeu = document.getElementById("sidemenu");
+
+      function openmenu() {
+        sidemeu.style.right = "0";
+      }
+      function closemenu() {
+        sidemeu.style.right = "-200px";
+      }
+    </script>
+
+    <script>
+      const scriptURL =
+        "https://script.google.com/macros/s/AKfycbzkuQf5vrr01OQMp0sNXnk8JZU2BhZ4MDb3Jk4RL1pnIYkRPqfwKKCXmBD90QS3_jot/exec";
+      const form = document.forms["submit-to-google-sheet"];
+      const msg = document.getElementById("msg");
+
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        fetch(scriptURL, { method: "POST", body: new FormData(form) })
+          .then((response) => {
+            msg.innerHTML = "Message sent successfully";
+            setTimeout(function () {
+              msg.innerHTML = "";
+            }, 5000);
+            form.reset();
+          })
+          .catch((error) => console.error("Error!", error.message));
+      });
+    </script>
+  </body>
+</html>
